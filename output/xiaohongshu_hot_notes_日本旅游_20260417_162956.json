@@ -1,0 +1,145 @@
+{
+  "keyword": "日本旅游",
+  "adapter": "mock",
+  "limit": 12,
+  "top_n": 4,
+  "summary": {
+    "keyword": "日本旅游",
+    "collected_count": 12,
+    "analyzed_count": 12,
+    "top_n": 4,
+    "average_hot_score": 9899.58,
+    "score_weights": {
+      "like_count": 1.0,
+      "collect_count": 1.5,
+      "comment_count": 1.2,
+      "share_count": 1.0
+    },
+    "time_decay_enabled": false,
+    "time_decay_half_life_hours": 72.0
+  },
+  "top_notes": [
+    {
+      "note_id": "mock-日本旅游-002",
+      "title": "日本旅游避坑清单：高收藏爆款模板",
+      "author": "阿喵种草笔记",
+      "url": "https://mock.xiaohongshu.local/notes/mock-002",
+      "published_at": "2026-04-16T18:29:56.718017+00:00",
+      "like_count": 6200,
+      "collect_count": 5400,
+      "comment_count": 720,
+      "share_count": 610,
+      "tags": [
+        "日本旅游",
+        "攻略",
+        "避坑"
+      ],
+      "summary": "典型高收藏内容，说明用户有明确回看需求。",
+      "source": "mock",
+      "base_score": 15774.0,
+      "decay_factor": 1.0,
+      "hot_score": 15774.0
+    },
+    {
+      "note_id": "mock-日本旅游-010",
+      "title": "日本旅游实拍前后对比：封面驱动的高点赞内容",
+      "author": "Ava拍摄手册",
+      "url": "https://mock.xiaohongshu.local/notes/mock-010",
+      "published_at": "2026-04-17T04:29:56.718017+00:00",
+      "like_count": 11200,
+      "collect_count": 1600,
+      "comment_count": 550,
+      "share_count": 420,
+      "tags": [
+        "日本旅游",
+        "实拍",
+        "对比"
+      ],
+      "summary": "强视觉驱动，点赞高于收藏。",
+      "source": "mock",
+      "base_score": 14680.0,
+      "decay_factor": 1.0,
+      "hot_score": 14680.0
+    },
+    {
+      "note_id": "mock-日本旅游-012",
+      "title": "日本旅游极简整理：收藏和分享双高",
+      "author": "拾一的整理术",
+      "url": "https://mock.xiaohongshu.local/notes/mock-012",
+      "published_at": "2026-04-16T02:29:56.718017+00:00",
+      "like_count": 5900,
+      "collect_count": 4200,
+      "comment_count": 460,
+      "share_count": 980,
+      "tags": [
+        "日本旅游",
+        "整理",
+        "清单"
+      ],
+      "summary": "适合识别可复用模板和工具型内容。",
+      "source": "mock",
+      "base_score": 13732.0,
+      "decay_factor": 1.0,
+      "hot_score": 13732.0
+    },
+    {
+      "note_id": "mock-日本旅游-001",
+      "title": "日本旅游通勤实测：高点赞但收藏一般的通勤搭配",
+      "author": "Luna穿搭研究所",
+      "url": "https://mock.xiaohongshu.local/notes/mock-001",
+      "published_at": "2026-04-17T02:29:56.718017+00:00",
+      "like_count": 9800,
+      "collect_count": 820,
+      "comment_count": 410,
+      "share_count": 530,
+      "tags": [
+        "日本旅游",
+        "通勤",
+        "每日搭配"
+      ],
+      "summary": "点赞冲得很快，但收藏转化偏低，适合识别高曝光型内容。",
+      "source": "mock",
+      "base_score": 12052.0,
+      "decay_factor": 1.0,
+      "hot_score": 12052.0
+    }
+  ],
+  "tag_stats": [
+    {
+      "tag": "日本旅游",
+      "count": 4
+    },
+    {
+      "tag": "攻略",
+      "count": 1
+    },
+    {
+      "tag": "避坑",
+      "count": 1
+    },
+    {
+      "tag": "实拍",
+      "count": 1
+    },
+    {
+      "tag": "对比",
+      "count": 1
+    },
+    {
+      "tag": "整理",
+      "count": 1
+    },
+    {
+      "tag": "清单",
+      "count": 1
+    },
+    {
+      "tag": "通勤",
+      "count": 1
+    },
+    {
+      "tag": "每日搭配",
+      "count": 1
+    }
+  ]
+}
